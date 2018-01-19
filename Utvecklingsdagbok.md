@@ -1,6 +1,12 @@
 # 2018-01-19
 ## Vad har jag gjort idag?
++ Skapat en layout-fil
++ Skapat grundläggande mappstruktur
++ git config
 
 ## Vad har jag lärt mig/vad var svårt?
++ Tyckte det var svårt att tänka ut ett grid-system på någon annans sida.
++ Lärt mig hur jag fuskar systemet och ändå jobbar från mitt privata konto.
 
 ## Vad ska jag göra nästa gång?
++ Ska börja på en css-layout och börja skapa grid.
