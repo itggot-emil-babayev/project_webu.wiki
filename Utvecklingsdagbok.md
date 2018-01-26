@@ -1,3 +1,11 @@
+# 2018-01-26 session 2
+## Vad har jag gjort idag?
+Skrivit färdigt index och gjort grovarbetet med att placera ut element och gridda de andra sidorna.
+## Vad har jag lärt mig/vad var svårt?
+Jag insåg att man måste vara tydlig och noggrann vid namngivning av ens klasser, så jag tränade på att effektivt namnge och återfinna klasser och element.
+## Vad ska jag göra nästa gång?
+Finslipa lite, funderar på att ändra i färgpaletten för att skapa en mer "extravagant" känsla.
+
 # 2018-01-26
 ## Vad har jag gjort idag?
 Jag har skrivit på min header, både html och css. 
