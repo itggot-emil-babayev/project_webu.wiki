@@ -1,5 +1,6 @@
 # 2018-01-26
 ## Vad har jag gjort idag?
+Jag har skrivit på min header, både html och css. 
 ## Vad har jag lärt mig/vad var svårt?
 ## Vad ska jag göra nästa gång?
 
