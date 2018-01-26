@@ -10,3 +10,14 @@
 
 ## Vad ska jag göra nästa gång?
 + Ska börja på en css-layout och börja skapa grid.
+
+# 2018-01-26
+## Vad har jag gjort idag?
+## Vad har jag lärt mig/vad var svårt?
+## Vad ska jag göra nästa gång?
+
+------MALL-------
+# 2018-0x-xx
+## Vad har jag gjort idag?
+## Vad har jag lärt mig/vad var svårt?
+## Vad ska jag göra nästa gång?
