@@ -2,7 +2,9 @@
 ## Vad har jag gjort idag?
 Jag har skrivit på min header, både html och css. 
 ## Vad har jag lärt mig/vad var svårt?
+Att komma ihåg css igen.
 ## Vad ska jag göra nästa gång?
+Fortsätta på main biten och skriva mindre C.
 
 # 2018-01-19
 ## Vad har jag gjort idag?
