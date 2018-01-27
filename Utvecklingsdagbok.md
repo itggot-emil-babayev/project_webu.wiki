@@ -1,3 +1,11 @@
+# 2018-01-27
+## Vad har jag gjort idag?
+Försökte lägga till desktop-funktionalitet.
+## Vad har jag lärt mig/vad var svårt?
+När jag lade till desktop pajade jag den mobila css-en.
+## Vad ska jag göra nästa gång?
+Fixa det.
+
 # 2018-01-26 session 2
 ## Vad har jag gjort idag?
 Skrivit färdigt index och gjort grovarbetet med att placera ut element och gridda de andra sidorna.
