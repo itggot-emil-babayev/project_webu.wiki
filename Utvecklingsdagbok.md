@@ -1,3 +1,11 @@
+# 2018-01-30
+## Vad har jag gjort idag?
+Fixat så att desktop-funktionalitet också fungerar. Insåg att man inte behöver använda media quieries just nu, och satte istället en maxbredd på body. Har också gjort lite finjusteringar på padding och bilderna.
+## Vad har jag lärt mig/vad var svårt?
+Att inse att jag inte behöver media queries. Läste på lite om github rollbacks också.
+## Vad ska jag göra nästa gång?
+Fortsätta finjustera.
+
 # 2018-01-27
 ## Vad har jag gjort idag?
 Försökte lägga till desktop-funktionalitet.
