@@ -4,7 +4,7 @@ Fixat så att desktop-funktionalitet också fungerar. Insåg att man inte behöv
 ## Vad har jag lärt mig/vad var svårt?
 Att inse att jag inte behöver media queries. Läste på lite om github rollbacks också.
 ## Vad ska jag göra nästa gång?
-Fortsätta finjustera.
+Fortsätta finjustera och lägga in en Google Maps-sida.
 
 # 2018-01-27
 ## Vad har jag gjort idag?
