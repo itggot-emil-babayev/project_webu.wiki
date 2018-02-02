@@ -1,10 +1,10 @@
 # 2018-02-02 session 2
 ## Vad har jag gjort idag?
-Gjort färdigt dropdown-menyn.
+Gjort färdigt dropdown-menyn och implementerat på alla undersidor.
 ## Vad har jag lärt mig/vad var svårt?
 Knappen som skulle öppna menyn vägrade försvinna när menyn öppnades. Löste det genom att gömma den när menyn öppnas.
 ## Vad ska jag göra nästa gång?
-Animera menyn och implementera den på alla undersidor.
+Animera menyn.
 
 # 2018-02-02
 ## Vad har jag gjort idag?
