@@ -1,3 +1,11 @@
+# 2018-02-02
+## Vad har jag gjort idag?
+Bytt ut bilden för index-sidan så att den passar sidans budskap bättre. Börjat designa en drop-down meny.
+## Vad har jag lärt mig/vad var svårt?
+Att få saker där jag vill att de ska vara. Samt att hitta en bild som faktiskt passar färgschemat och budskapet.
+## Vad ska jag göra nästa gång?
+Fortsätta på drop-down-menyn genom att lägga till hur den skall se ut när den är stängd samt lägga till js.
+
 # 2018-01-30
 ## Vad har jag gjort idag?
 Fixat så att desktop-funktionalitet också fungerar. Insåg att man inte behöver använda media quieries just nu, och satte istället en maxbredd på body. Har också gjort lite finjusteringar på padding och bilderna.
