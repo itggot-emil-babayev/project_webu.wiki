@@ -1,3 +1,13 @@
+# 2018-02-09
+## Vad har jag gjort idag?
++ Har försökt animera menyn, men misslyckats fatalt och suttit och skrivit på itgmerch istället.
++ Startat en ny branch på github
+## Vad har jag lärt mig/vad var svårt?
++ Att förstå hur branches fungerar och hur man skapar dem.
++ Att animera menyn var svårt eftersom jag inte förstod vad jag riktigt skulle göra. Jag har ingen plan för hur och vad som skall animeras.
+## Vad ska jag göra nästa gång?
++ Fortsätta försöka animera menyn, och antagligen fortsätta ge upp.
+
 # 2018-02-02 session 2
 ## Vad har jag gjort idag?
 Gjort färdigt dropdown-menyn och implementerat på alla undersidor.
