@@ -1,3 +1,13 @@
+# 2018-03-02
+## Vad har jag gjort idag?
++ Animera menyn.
++ Animera menyn mer.
++ Fått hjälp av David.
+## Vad har jag lärt mig/vad var svårt?
++ Animera menyn.
+## Vad ska jag göra nästa gång?
++ Animera menyn.
+
 # 2018-02-09
 ## Vad har jag gjort idag?
 + Har försökt animera menyn, men misslyckats fatalt och suttit och skrivit på itgmerch istället.
