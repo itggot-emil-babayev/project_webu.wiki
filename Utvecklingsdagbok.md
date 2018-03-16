@@ -1,3 +1,12 @@
+# 2018-03-16
+## Vad har jag gjort idag?
++ Implementerat stasis på sidan genom att döpa om och omorganisera filer samt lägga in controllern.
++ Photoshoppat en bild som uppfyller betygskraven. (Vernon som äter korv)
+## Vad har jag lärt mig/vad var svårt?
++ Jag kom typ inte ihåg någon Photoshop så att jag fick lägga tid på att lära mig det igen.
+## Vad ska jag göra nästa gång?
++ Antagligen ingenting för att jag har gjort det som krävdes av mig. Men kanske skriva till någon feature om jag kommer på något.
+
 # 2018-03-02
 ## Vad har jag gjort idag?
 + Animera menyn.
